@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculo de Agua</title>
+    <link rel="stylesheet" href="calc.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Henny+Penny&family=Sue+Ellen+Francisco&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <br /><br />
+    <div id="contenedor">
+      <h1>Calculo de Agua</h1>
+      <p>
+        La siguiente calculadora le ayudará apredner sobre la canitidad de agua
+        que usted y su famlia consumen diariamente
+      </p>
+      <div id="calc">
+        <h2>Número de Personas en su familia</h2>
+        <input type="number" id="numPersonas" placeholder="Ej: 2" />
+
+        <h2>Cantitdad de litros que se consumen, al día, por persona.</h2>
+        <input type="number" id="numLitros" placeholder="Ej: 50" />
+        <br /><br />
+        <button id="btn-calcular">Calcular</button>
+        <button id="btn-limpiar">Limpiar</button>
+        <br /><br />
+        <div id="resultado"></div>
+        <br />
+        <div id="recs"></div>
+      </div>
+    </div>
+    <script src="calc.js"></script>
+  </body>
+</html>

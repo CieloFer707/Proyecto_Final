@@ -1,0 +1,79 @@
+body {
+  background-image: url(fondo.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#contenedor {
+  width: 50%;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #FDF8FC;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+#deptoimg {
+    width: 75%;
+    border-radius: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #8b98a3;
+  background-color: #99A4AA;
+  color: white;
+  cursor: pointer;
+  height: 50px;
+}
+
+button:hover {
+  background-color: #49575e;
+}
+
+select {
+    width: 70%;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #d0a5ae;
+    font-family: "Sue Ellen Francisco", cursive;
+    background-color: #F0DCCF;
+    height: 50px;
+}
+
+#deptoselect {
+  color: #884055;
+  font-family: "Sue Ellen Francisco", cursive;
+  font-size: 1.2em;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#btn-limpiar {
+    color: #FBFFFF;
+  font-family: "Sue Ellen Francisco", cursive;
+  font-size: 1.2em;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+    color: #884055;
+  font-family: "Henny Penny", cursive;
+}
+
+h2{
+  color: #884055;
+  font-family: "Henny Penny", cursive;
+  font-size: 1.5em;
+  font-weight: 300;
+}
+
+p {
+  color: #3f1a25;
+  font-family: "Sue Ellen Francisco", cursive;
+  font-size: 1.2em;
+}
